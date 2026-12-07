@@ -4,22 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>
-      Solviyo – Website & App Development Company in Parbhani, Pune, Nanded
-    </title>
+    <title>Solviyo – Website & App Development Company in Pune</title>
     <meta
       name="description"
-      content="Solviyo is a software company in Parbhani & Pune offering website development, Android & iOS app development, technical support and business development for schools, hospitals, NGOs, shops, salons and organizations across Maharashtra."
+      content="Solviyo is a software company in Pune offering website development, Android & iOS app development, technical support and business development for schools, hospitals, NGOs, shops, salons and organizations across Maharashtra."
     />
     <meta
       name="keywords"
-      content="website development Parbhani, app development Parbhani, software company Parbhani, website development Pune, app development Pimpri Chinchwad, website development Nanded, Hingoli, Jintur, Jalna, Chhatrapati Sambhajinagar, school website, hospital software, salon app, billing app, Solviyo"
+      content="website development, app development, software company, website development, app development, website development, school website, hospital software, salon app, billing app, Solviyo"
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://solviyo.netlify.app/" />
     <meta name="theme-color" content="#0a0a0a" />
     <meta name="geo.region" content="IN-MH" />
-    <meta name="geo.placename" content="Parbhani, Pune" />
+    <meta name="geo.placename" content="Pune" />
 
     <!-- Paste your Google Search Console verification tag here -->
 
@@ -31,7 +29,7 @@
     <meta property="og:site_name" content="Solviyo" />
     <meta
       property="og:title"
-      content="Solviyo – Website & App Development in Parbhani, Pune & Maharashtra"
+      content="Solviyo – Website & App Development in Pune & Maharashtra"
     />
     <meta
       property="og:description"
@@ -53,6 +51,70 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Clients: logo tiles + aligned cards (can be moved into style.css) */
+      .client-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        flex-shrink: 0;
+        height: 160px;
+        margin-bottom: 18px;
+        padding: 12px;
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      .client-logo.light {
+        background: #fff;
+      }
+      .client-logo.dark {
+        background: #000;
+      }
+      .card.client .client-logo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+      .card.client {
+        display: flex;
+        flex-direction: column;
+      }
+      .card.client .tag {
+        align-self: flex-start;
+      }
+      .card.client p,
+      .card.client ul {
+        margin-bottom: 14px;
+      }
+      .card.client ul {
+        list-style: none;
+        margin-top: 0;
+        padding: 0;
+        display: grid;
+        gap: 8px;
+      }
+      .card.client li {
+        position: relative;
+        padding-left: 24px;
+        color: inherit;
+        opacity: 0.8;
+      }
+      .card.client li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        font-weight: 700;
+      }
+      .card.client .btn {
+        margin-top: auto;
+        align-self: flex-start;
+      }
+    </style>
 
     <script type="application/ld+json">
       {
@@ -150,7 +212,7 @@
             "name": "Which company does website development in Parbhani?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Solviyo is a software company based in Parbhani and Pune that builds websites, Android and iOS apps, and business software for local clients."
+              "text": "Solviyo is a software company based in Pune that builds websites, Android and iOS apps, and business software for local clients."
             }
           },
           {
@@ -232,8 +294,9 @@
         <a href="#contact" class="btn sm">Let's talk</a>
       </nav>
       <div class="lang" id="lang">
-        <button data-l="en">EN</button><button data-l="hi">हिं</button
-        ><button data-l="mr">म</button>
+        <button data-l="en">EN</button>
+        <!-- <button data-l="hi">हिं</button
+        ><button data-l="mr">म</button> -->
       </div>
       <button class="icon" id="theme" aria-label="Toggle dark mode">◐</button>
       <button class="burger" id="burger" aria-label="Menu">
@@ -281,10 +344,10 @@
       </h2>
       <div class="grid two">
         <p class="reveal muted">
-          Solviyo is a technology startup from Parbhani and Pune. We understand
-          how Indian businesses work, so we build apps and websites that fit
-          your daily operations — billing, bookings, customers — and help you
-          reach more people.
+          Solviyo is a technology startup from Pune. We understand how Indian
+          businesses work, so we build apps and websites that fit your daily
+          operations — billing, bookings, customers — and help you reach more
+          people.
         </p>
         <div class="stats reveal">
           <div><b data-n="3">0</b><span>Platforms</span></div>
@@ -374,113 +437,76 @@
     <section id="clients" class="wrap">
       <p class="eyebrow reveal">Clients</p>
       <h2 class="reveal">Businesses that trust us.</h2>
-      <div class="grid two">
+      <div class="grid cards">
         <article class="card client reveal">
+          <div class="client-logo light">
+            <img
+              src="assets/maha-rent-agreement.png"
+              alt="Maha Rent Agreement logo"
+              loading="lazy"
+            />
+          </div>
           <span class="tag">Website</span>
           <h3>Maha Rent Agreement</h3>
           <p>
             Online rent agreement platform that saves customers time and
             paperwork.
           </p>
+          <ul>
+            <li>Leads delivered straight to email and WhatsApp</li>
+            <li>Easy stamp duty process</li>
+          </ul>
+          <a
+            class="btn sm ghost"
+            href="https://www.maharentagreement.com"
+            target="_blank"
+            rel="noopener"
+            >Visit website →</a
+          >
         </article>
+
         <article class="card client reveal">
+          <div class="client-logo light">
+            <img
+              src="assets/indian-coconut.svg"
+              alt="Indian Coconut logo"
+              loading="lazy"
+            />
+          </div>
           <span class="tag">Mobile App</span>
           <h3>Indian Coconut</h3>
           <p>An app to manage day-to-day business operations in one place.</p>
+          <ul>
+            <li>Billing with GST and non-GST prices</li>
+            <li>Generate, edit and print bills</li>
+            <li>Share bills with customers on WhatsApp</li>
+            <li>Inventory tracking</li>
+          </ul>
         </article>
-      </div>
-    </section>
 
-    <section id="who" class="wrap">
-      <p class="eyebrow reveal">Who we serve</p>
-      <h2 class="reveal">
-        Website &amp; app development for local institutions and businesses.
-      </h2>
-      <div class="grid cards">
-        <article class="card reveal">
-          <h3>Schools &amp; Educational Institutes</h3>
+        <article class="card client reveal">
+          <div class="client-logo dark">
+            <img
+              src="assets/makeover-by-kashish.png"
+              alt="Makeover by Kashish logo"
+              loading="lazy"
+            />
+          </div>
+          <span class="tag">Website + WhatsApp Booking</span>
+          <h3>Makeover by Kashish</h3>
           <p>
-            School websites, admission and fee management, student and
-            attendance apps.
+            Bridal makeup artist website for a beauty parlour in Kondhwa, Pune,
+            with a WhatsApp appointment booking system. Clients pick a look and
+            a slot, and the request opens straight in WhatsApp.
           </p>
+          <a
+            class="btn sm ghost"
+            href="https://makeoverbykashish.in/"
+            target="_blank"
+            rel="noopener"
+            >Visit website →</a
+          >
         </article>
-        <article class="card reveal">
-          <h3>Hospitals &amp; Clinics</h3>
-          <p>Appointment booking, patient records and billing software.</p>
-        </article>
-        <article class="card reveal">
-          <h3>NGOs &amp; Organizations</h3>
-          <p>Donation websites, member management and event pages.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Shops &amp; Retailers</h3>
-          <p>Billing apps, inventory tracking and online catalogs.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Salons &amp; Parlors</h3>
-          <p>Online booking, customer records and offers via WhatsApp.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Startups &amp; Business Development</h3>
-          <p>Digital strategy, branding, Google presence and growth support.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="areas" class="wrap">
-      <p class="eyebrow reveal">Service areas</p>
-      <h2 class="reveal">
-        Software company serving Parbhani, Pune and across Maharashtra.
-      </h2>
-      <p class="muted reveal">
-        Solviyo provides website development, app development, technical support
-        and business development in:
-      </p>
-      <ul class="areas reveal">
-        <li>Parbhani</li>
-        <li>Jintur</li>
-        <li>Hingoli</li>
-        <li>Nanded</li>
-        <li>Jalna</li>
-        <li>Aurangabad (Chhatrapati Sambhajinagar)</li>
-        <li>Pune</li>
-        <li>Pimpri-Chinchwad</li>
-      </ul>
-      <div class="faq">
-        <details class="reveal">
-          <summary>Which company does website development in Parbhani?</summary>
-          <p>
-            Solviyo is a software company based in Parbhani and Pune that builds
-            websites, Android and iOS apps, and business software for local
-            clients.
-          </p>
-        </details>
-        <details class="reveal">
-          <summary>
-            Do you build websites and apps for schools, hospitals and NGOs?
-          </summary>
-          <p>
-            Yes. We build admission and fee management systems for schools,
-            appointment and patient record tools for hospitals, donation and
-            volunteer websites for NGOs, and booking and billing apps for shops,
-            salons and parlors.
-          </p>
-        </details>
-        <details class="reveal">
-          <summary>Which areas do you serve?</summary>
-          <p>
-            We serve Parbhani, Jintur, Hingoli, Nanded, Jalna, Aurangabad
-            (Chhatrapati Sambhajinagar), Pune and Pimpri-Chinchwad, and also
-            work with clients across Maharashtra remotely.
-          </p>
-        </details>
-        <details class="reveal">
-          <summary>How can I contact Solviyo?</summary>
-          <p>
-            Message us on WhatsApp at +91 95456 89533 or email
-            shaikhj2001@gmail.com. We reply quickly.
-          </p>
-        </details>
       </div>
     </section>
 
@@ -500,7 +526,7 @@
           <a class="row" href="mailto:shaikhj2001@gmail.com"
             >✉ shaikhj2001@gmail.com</a
           >
-          <p class="row">📍 Parbhani &amp; Pune, India</p>
+          <p class="row">📍 Pune, India</p>
           <div class="social">
             <a
               href="https://www.linkedin.com/in/shaikhzuber"
@@ -557,8 +583,8 @@
 
     <footer>
       <p>
-        © <span id="yr"></span> Solviyo · Website &amp; App Development in
-        Parbhani, Pune &amp; Maharashtra
+        © <span id="yr"></span> Solviyo · Website &amp; App Development in Pune
+        &amp; Maharashtra
       </p>
       <div class="social">
         <a
